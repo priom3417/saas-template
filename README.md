@@ -39,8 +39,10 @@ flowchart TD
         direction TB
         O["/new-feature spec and wireframes"] --> P{"Approved?"}
         P -- "no: revise" --> O
-        P -- "yes" --> Q["/new-plan small tasks"]
-        Q --> R{"Approved?"}
+        P -- "yes" --> Q["/new-plan small tasks, large plans in parts"]
+        Q --> X{"More parts?"}
+        X -- "yes: new session" --> Q
+        X -- "no" --> R{"Approved?"}
         R -- "no: revise" --> Q
         R -- "yes" --> S["/next-task build and test one task"]
         S --> T{"Approved?"}

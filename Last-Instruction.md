@@ -8,7 +8,7 @@
 2. **আইডিয়া লিখুন।** `docs/00-product/idea_template.md` কপি করে `idea.md` বানান। তাতে আপনার SaaS আইডিয়া লিখুন। এলোমেলো নোট হলেও চলবে, বাংলা, Banglish বা ইংরেজি, যেকোনো ভাষায়।
 3. **`/write-overview` চালান।** Claude ছোট ছোট অংশে আপনাকে প্রশ্ন করবে, রাউন্ডে রাউন্ডে, যতক্ষণ না সব পরিষ্কার হয়। প্রতিটা অংশ আলাদা session-এ করুন। সব অংশ শেষ হলে `docs/00-product/overview.md` তৈরি হবে। সেটা review করুন।
 4. **`/start-project` চালান।** Claude নিচের ৮টা ধাপে বাকি ডকগুলো লিখবে। প্রতি ধাপে আগে সব প্রশ্ন শেষ করবে, তারপর লিখবে। আপনি approve করলে তবেই commit করবে।
-5. **ফিচার বানান।** `/new-feature` → `/new-plan` → `/next-task`, Uddom-এর মতোই।
+5. **ফিচার বানান।** `/new-feature` → `/new-plan` → `/next-task`, Uddom-এর মতোই। Plan-এ ৫টির বেশি task হলে `/new-plan` কয়েকটি session-এ চালাতে হবে, প্রতিবার একটি অংশ।
 
 ## `/start-project`-এর ৮টা ধাপ
 
